@@ -66,7 +66,7 @@ Rectangle
             left: packageItem.right
             right: parent.right
             top: parent.top
-            topMargin: UM.Theme.getSize("narrow_margin").height
+            topMargin: UM.Theme.getSize("default_margin").height
             leftMargin: UM.Theme.getSize("default_margin").width
             rightMargin:UM.Theme.getSize("thick_margin").width
         }
@@ -74,7 +74,7 @@ Rectangle
         Label
         {
             text: packageData.displayName
-            font: UM.Theme.getFont("medium_bold")
+            font: UM.Theme.getFont("large_bold")
             color: UM.Theme.getColor("text")
             verticalAlignment: Text.AlignTop
         }
@@ -204,7 +204,7 @@ Rectangle
             property real lastLineWidth: 0; //Store the width of the last line, to properly position the elision.
 
             text: packageData.description
-            font: UM.Theme.getFont("default")
+            font: UM.Theme.getFont("medium")
             color: UM.Theme.getColor("text")
             maximumLineCount: 2
             wrapMode: Text.Wrap
@@ -328,6 +328,6 @@ Rectangle
     FontMetrics
     {
         id: fontMetrics
-        font: UM.Theme.getFont("default")
+        font: UM.Theme.getFont("medium")
     }
 }
